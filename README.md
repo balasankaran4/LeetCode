@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/balasankaran4/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1732-find-the-highest-altitude](https://github.com/balasankaran4/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/balasankaran4/LeetCode/tree/master/2574-left-and-right-sum-differences) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/balasankaran4/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/balasankaran4/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/balasankaran4/LeetCode/tree/master/0169-majority-element) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/balasankaran4/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/balasankaran4/LeetCode/tree/master/0169-majority-element) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/balasankaran4/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
