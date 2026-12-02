@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/balasankaran4/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/balasankaran4/LeetCode/tree/master/0724-find-pivot-index) |
 | [1470-shuffle-the-array](https://github.com/balasankaran4/LeetCode/tree/master/1470-shuffle-the-array) |
+| [1732-find-the-highest-altitude](https://github.com/balasankaran4/LeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Two Pointers
 |  |
 | ------- |
@@ -115,4 +116,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/balasankaran4/LeetCode/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/balasankaran4/LeetCode/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
