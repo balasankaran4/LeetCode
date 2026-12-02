@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/balasankaran4/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/balasankaran4/LeetCode/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/balasankaran4/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/balasankaran4/LeetCode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/balasankaran4/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0704-binary-search](https://github.com/balasankaran4/LeetCode/tree/master/0704-binary-search) |
 ## Binary Tree
 |  |
 | ------- |
