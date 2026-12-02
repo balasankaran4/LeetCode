@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/balasankaran4/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0326-power-of-three](https://github.com/balasankaran4/LeetCode/tree/master/0326-power-of-three) |
 ## Stack
 |  |
 | ------- |
@@ -84,4 +85,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/balasankaran4/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/balasankaran4/LeetCode/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
