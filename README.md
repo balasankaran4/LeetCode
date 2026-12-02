@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/balasankaran4/LeetCode/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/balasankaran4/LeetCode/tree/master/0125-valid-palindrome) |
 ## Sorting
 |  |
 | ------- |
@@ -38,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/balasankaran4/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/balasankaran4/LeetCode/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
