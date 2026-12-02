@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/balasankaran4/LeetCode/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/balasankaran4/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/balasankaran4/LeetCode/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/balasankaran4/LeetCode/tree/master/0724-find-pivot-index) |
 ## Two Pointers
 |  |
 | ------- |
@@ -109,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/balasankaran4/LeetCode/tree/master/0392-is-subsequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/balasankaran4/LeetCode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
