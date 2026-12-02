@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/balasankaran4/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/balasankaran4/LeetCode/tree/master/0169-majority-element) |
+| [0372-super-pow](https://github.com/balasankaran4/LeetCode/tree/master/0372-super-pow) |
 ## Tree
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/balasankaran4/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0326-power-of-three](https://github.com/balasankaran4/LeetCode/tree/master/0326-power-of-three) |
+| [0372-super-pow](https://github.com/balasankaran4/LeetCode/tree/master/0372-super-pow) |
 ## Stack
 |  |
 | ------- |
@@ -90,4 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/balasankaran4/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/balasankaran4/LeetCode/tree/master/0326-power-of-three) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/balasankaran4/LeetCode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/balasankaran4/LeetCode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
