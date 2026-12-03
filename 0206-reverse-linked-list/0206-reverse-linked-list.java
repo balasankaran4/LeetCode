@@ -8,19 +8,17 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
+
+
 class Solution {
     public ListNode reverseList(ListNode head) {
-        ListNode node = new ListNode();
-        ListNode curr = head;
-        ListNode next= null;
 
-        while(curr!=null){
-            next = curr.next;
-            curr.next = node.next;
-            node.next = curr;
-            curr = next;
+        if (head == null || head.next == null) {
+            return head;
         }
-        return node.next;
-        
+        ListNode newHead = reverseList(head.next);
+        head.next.next = head;
+        head.next = null;
+        return newHead;
     }
 }
