@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/balasankaran4/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0326-power-of-three](https://github.com/balasankaran4/LeetCode/tree/master/0326-power-of-three) |
 | [0372-super-pow](https://github.com/balasankaran4/LeetCode/tree/master/0372-super-pow) |
+| [0672-bulb-switcher-ii](https://github.com/balasankaran4/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/balasankaran4/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -160,4 +161,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/balasankaran4/LeetCode/tree/master/3894-traffic-signal-color) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/balasankaran4/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/balasankaran4/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/balasankaran4/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
