@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/balasankaran4/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/balasankaran4/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/balasankaran4/LeetCode/tree/master/0392-is-subsequence) |
+| [3894-traffic-signal-color](https://github.com/balasankaran4/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/balasankaran4/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0326-power-of-three](https://github.com/balasankaran4/LeetCode/tree/master/0326-power-of-three) |
 | [0372-super-pow](https://github.com/balasankaran4/LeetCode/tree/master/0372-super-pow) |
+| [3894-traffic-signal-color](https://github.com/balasankaran4/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -154,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/balasankaran4/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/balasankaran4/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
